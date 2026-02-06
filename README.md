@@ -6,6 +6,19 @@ A production-ready task management mobile application built with React Native (E
 ![Expo](https://img.shields.io/badge/Expo-54-black)
 ![Firebase](https://img.shields.io/badge/Firebase-12-orange)
 
+## Screenshots
+
+<p align="center">
+  <img src="assets/screenshots/login.jpeg" width="200" alt="Login Screen" />
+  <img src="assets/screenshots/register.jpeg" width="200" alt="Register Screen" />
+  <img src="assets/screenshots/task-list.jpeg" width="200" alt="Task List" />
+</p>
+<p align="center">
+  <img src="assets/screenshots/add-task.jpeg" width="200" alt="Add Task" />
+  <img src="assets/screenshots/edit-task.jpeg" width="200" alt="Edit Task" />
+  <img src="assets/screenshots/empty-state.jpeg" width="200" alt="Empty State" />
+</p>
+
 ## Features
 
 ### Authentication
@@ -47,19 +60,6 @@ A production-ready task management mobile application built with React Native (E
 - **Offline Storage:** AsyncStorage
 - **Network Detection:** @react-native-community/netinfo
 - **UI:** Custom components with Ionicons
-
-## Screenshots
-
-<p align="center">
-  <img src="assets/screenshots/login.jpeg" width="200" alt="Login Screen" />
-  <img src="assets/screenshots/register.jpeg" width="200" alt="Register Screen" />
-  <img src="assets/screenshots/task-list.jpeg" width="200" alt="Task List" />
-</p>
-<p align="center">
-  <img src="assets/screenshots/add-task.jpeg" width="200" alt="Add Task" />
-  <img src="assets/screenshots/edit-task.jpeg" width="200" alt="Edit Task" />
-  <img src="assets/screenshots/empty-state.jpeg" width="200" alt="Empty State" />
-</p>
 
 ## Project Structure
 
